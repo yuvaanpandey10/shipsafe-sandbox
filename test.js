@@ -1,2 +1,2 @@
-console.log('tests pass');
-process.exit(0);
+console.error('tests fail');
+process.exit(1);
